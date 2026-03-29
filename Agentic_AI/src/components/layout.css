@@ -1,0 +1,50 @@
+/* ================================================
+   LAYOUT — FULL SCREEN
+   ================================================ */
+
+.app-container {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  background-color: #f0f4f8;
+}
+
+/* Content fills the full screen below the navbar */
+.content-area {
+  flex: 1;
+  width: 100%;
+  padding-top: 68px;
+  /* matches navbar height */
+  display: flex;
+  flex-direction: column;
+  z-index: 1;
+}
+
+/* Subtle decorative background glows (light-mode) */
+.glow-circle {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.07;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.blue-glow {
+  width: 600px;
+  height: 600px;
+  top: -150px;
+  left: -150px;
+  background: #2563eb;
+}
+
+.purple-glow {
+  width: 600px;
+  height: 600px;
+  bottom: -150px;
+  right: -150px;
+  background: #7c3aed;
+}
